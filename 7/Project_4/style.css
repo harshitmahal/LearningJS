@@ -1,0 +1,105 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #202020;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 95%;
+  max-width: 690px;
+  min-height: 840px;
+  margin: 26px auto;
+  background-color: #474747;
+  text-align: center;
+}
+
+header {
+  background-color: #111;
+  padding: 5px;
+}
+
+header h1 {
+  font-size: 36px;
+}
+
+.game-area {
+  padding: 24px 15px;
+}
+
+.game-area p {
+  font-size: 23px;
+  margin-bottom: 18px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+label {
+  font-size: 80px;
+  margin-top: 55px;
+  margin-bottom: 36px;
+}
+
+input {
+  width: 380px;
+  height: 76px;
+  border: 8px solid #777;
+  background-color: white;
+  font-size: 30px;
+  text-align: center;
+}
+
+button {
+  width: 306px;
+  height: 76px;
+  margin-top: 76px;
+  background-color: #111;
+  color: white;
+  border: none;
+  border-radius: 16px;
+  font-size: 30px;
+  cursor: pointer;
+}
+
+.results {
+  margin-top: 24px;
+}
+
+.results p {
+  font-size: 23px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 600px) {
+  label {
+      font-size: 45px;
+  }
+
+  input {
+      width: 90%;
+  }
+
+  button {
+      width: 80%;
+  }
+
+  .game-area p {
+      font-size: 18px;
+  }
+}
+
+#newGame {
+  border: 1px solid white;
+  padding: 1rem;
+  cursor: pointer;
+}
