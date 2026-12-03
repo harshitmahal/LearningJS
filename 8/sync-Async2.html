@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>HELLO JS</h1>
+    <button id="start">Start</button>
+    <button id="stop">Stop</button>
+  </body>
+  <script>
+    // setInterval(function(){
+    //   console.log("Harshit",Date.now());
+    // },1000)
+
+    const sayName = function () {
+      console.log("Hello Harshit", Date.now());
+    };
+    let interval1;
+    document.querySelector("#start").addEventListener("click", function (e) {
+      interval1 = setInterval(sayName, 2000);
+      console.log("Interval Started");
+    });
+
+    document.querySelector("#stop").addEventListener(
+      "click",
+      function (e) {
+        clearInterval(interval1);
+        console.log("Interval Stopped");
+      },
+      false
+    );
+  </script>
+</html>

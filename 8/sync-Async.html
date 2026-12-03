@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Hello JavaScript</h1>
+    <button id="stop">Stop</button>
+  </body>
+  <script>
+    const greetHarshit = function () {
+      console.log("Hi Harshit");
+    };
+    const changeText = () => {
+      document.querySelector("h1").innerHTML = "I am learning JavaScript";
+    };
+    const changeMe = setTimeout(changeText, 2000);
+    setTimeout(greetHarshit, 2000);
+    // setInterval(greetHarshit, 2000);
+
+    document.querySelector('#stop').addEventListener('click',function(e){ 
+      clearTimeout(changeMe);
+      console.log("STOPPED");
+    },false);
+
+  </script>
+</html>
